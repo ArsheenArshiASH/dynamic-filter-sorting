@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fetch API</title>
+   <!-- google fonts -->
+   <link rel="preconnect" href="https://fonts.googleapis.com">
+   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+   <link href="https://fonts.googleapis.com/css2?family=Moon+Dance&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+ 
+    <!--custon style sheet  -->
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+<dialog class="productDialog">
+  <div class="dialogContent"></div>
+  <button class="closeDialog">Close</button>
+</dialog>
+<!-- header start -->
+<header>
+<div class="container">
+ <h2>Desire Store</h2>
+ <nav>
+  <ul>
+    <li><a href="#">Home</a></li>
+    <li><a href="#">About Us</a></li>
+    <li><a href="#">Contact</a></li>
+  </ul>
+ </nav>
+
+ <form role="search">
+  <input type="search" id="search-input"  placeholder="Enter a product name">
+  <button type="submit" id="submit-btn">Search</button>
+</form>
+</div>
+</header>
+
+<section>
+  <div class="container">
+    
+                                    
+    <div class="grid-container">
+      <aside>
+        <h2>Filter Categories</h2>
+        <select name="categories" id="Select-categories">
+      
+          <option value="categories">Categories</option>
+          <option value="beauty">Beauty</option>
+          <option value="fragrances">Fragrances</option>
+          <option value="furniture">Furniture</option>
+          <option value="groceries">Groceries</option>
+         
+        </select>
+
+        <h2>Filter By Brands</h2>
+
+        <div class="brandConatiner">
+        <span class="brand">Glamour Beauty</span>
+        <span class="brand">Essence</span>
+        <span class="brand">Velvet Touch</span>
+        <span class="brand">Annibale Colombo</span>
+        <span class="brand">Gucci</span>
+        <span class="brand">Chanel</span>
+        <span class="brand">Calvin Klein</span>
+        <span class="brand">Nail Couture</span>
+        <span class="brand">Furniture Co.</span>
+        <span class="brand">Chic Cosmetics</span>
+        <span class="brand">All Brands</span>
+
+      </div>
+      </aside>
+
+      <main class="main-container">
+           <h1>Desire Products</h1>
+           <select name="priceSorting" id="sort">
+            <option value="sortByPrice">Sort By Price</option>
+            <option value="lowToHigh">Low to High</option>
+            <option value="highToLow">High to Low</option>
+           </select>
+         
+          <div class="product-container">
+            <!-- fetched cards here -->
+          </div>
+      </main>
+
+    </div>
+  </div>
+</section>
+
+
+
+
+
+<!-- js file -->
+    <script src="./index.js"></script>
+</body>
+
+</html>
